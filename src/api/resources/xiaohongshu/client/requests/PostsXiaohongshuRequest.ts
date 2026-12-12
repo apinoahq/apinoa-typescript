@@ -5,6 +5,6 @@
  *     {}
  */
 export interface PostsXiaohongshuRequest {
-    /** Not served: the profile page lists a creator's posts without their ids. Ask `profile`, whose `ext.posts` lists them. */
+    /** Not served: the profile page lists a creator's posts without their ids. Ask `profile`, whose `ext.posts` gives each one's title, date, likes and cover. */
     username?: string;
 }

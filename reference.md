@@ -2197,6 +2197,71 @@ await client.google.reviews();
 </dl>
 </details>
 
+<details><summary><code>client.google.<a href="/src/api/resources/google/client/Client.ts">goto</a>({ ...params }) -> Apinoa.ResolvedLinkResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Returns `ResolvedLink` in `data`. Costs 0 units. Reference: https://apinoa.com/docs/api-reference/google/goto
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```typescript
+await client.google.goto({
+    url: "url"
+});
+
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**request:** `Apinoa.GotoGoogleRequest` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**requestOptions:** `GoogleClient.RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
 ## GoogleAds
 <details><summary><code>client.googleAds.<a href="/src/api/resources/googleAds/client/Client.ts">advertisers</a>({ ...params }) -> Apinoa.AdvertiserPageResponse</code></summary>
 <dl>

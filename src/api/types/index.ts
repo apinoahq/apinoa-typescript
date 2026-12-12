@@ -109,6 +109,8 @@ export * from "./ReaderPageResponse.js";
 export * from "./Redirect.js";
 export * from "./Related.js";
 export * from "./RelatedItem.js";
+export * from "./ResolvedLink.js";
+export * from "./ResolvedLinkResponse.js";
 export * from "./Result.js";
 export * from "./ResultsPage.js";
 export * from "./ResultsPageResponse.js";
