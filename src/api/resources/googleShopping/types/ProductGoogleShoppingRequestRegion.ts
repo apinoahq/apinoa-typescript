@@ -5,6 +5,11 @@ export const ProductGoogleShoppingRequestRegion = {
     Gb: "GB",
     Ca: "CA",
     Au: "AU",
+    Br: "BR",
+    De: "DE",
+    Fr: "FR",
+    Jp: "JP",
+    Es: "ES",
 } as const;
 export type ProductGoogleShoppingRequestRegion =
     (typeof ProductGoogleShoppingRequestRegion)[keyof typeof ProductGoogleShoppingRequestRegion];
