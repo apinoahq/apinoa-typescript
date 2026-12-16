@@ -11,6 +11,11 @@ export const SuggestionsBingRequestCountry = {
     At: "AT",
     Jp: "JP",
     Kr: "KR",
+    Br: "BR",
+    Es: "ES",
+    Mx: "MX",
+    In: "IN",
+    Nl: "NL",
 } as const;
 export type SuggestionsBingRequestCountry =
     (typeof SuggestionsBingRequestCountry)[keyof typeof SuggestionsBingRequestCountry];

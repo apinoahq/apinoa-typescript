@@ -60,11 +60,12 @@ export class ReaderClient {
         request: Apinoa.PageReaderRequest,
         requestOptions?: ReaderClient.RequestOptions,
     ): Promise<core.WithRawResponse<Apinoa.ReaderPageResponse>> {
-        const { url, include, maxChars, country } = request;
+        const { url, include, maxChars, format, country } = request;
         const _queryParams: Record<string, unknown> = {
             url,
             include,
             maxChars,
+            format,
             country: country != null ? country : undefined,
         };
         const _authRequest: core.AuthRequest = await this._options.authProvider.getAuthRequest();
@@ -86,6 +87,7 @@ export class ReaderClient {
                 .queryBuilder()
                 .addMany(_queryParams)
                 .add("include", _queryParams.include, { style: "comma" })
+                .add("format", _queryParams.format, { style: "comma" })
                 .mergeAdditional(requestOptions?.queryParams)
                 .build(),
             timeoutMs: (requestOptions?.timeoutInSeconds ?? this._options?.timeoutInSeconds ?? 300) * 1000,

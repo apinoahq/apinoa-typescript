@@ -11,5 +11,10 @@ export const SearchGoogleRequestCountry = {
     At: "AT",
     Jp: "JP",
     Kr: "KR",
+    Br: "BR",
+    Es: "ES",
+    Mx: "MX",
+    In: "IN",
+    Nl: "NL",
 } as const;
 export type SearchGoogleRequestCountry = (typeof SearchGoogleRequestCountry)[keyof typeof SearchGoogleRequestCountry];

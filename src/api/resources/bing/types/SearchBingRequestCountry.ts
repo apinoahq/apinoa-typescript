@@ -11,5 +11,10 @@ export const SearchBingRequestCountry = {
     At: "AT",
     Jp: "JP",
     Kr: "KR",
+    Br: "BR",
+    Es: "ES",
+    Mx: "MX",
+    In: "IN",
+    Nl: "NL",
 } as const;
 export type SearchBingRequestCountry = (typeof SearchBingRequestCountry)[keyof typeof SearchBingRequestCountry];
